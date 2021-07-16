@@ -14,7 +14,7 @@
  This file is the template for the `BaseCmd` type, but can work for most commands with slight modification. There are two cases regarding command types that will change what the constructor must do.
 1. The command will inherit from `BaseCmd`.
 	* The first argument of the constructor of this command must be expanded to the arguments of the super constructor. The template implements this, but it's worth noting.
-2. The command will inherit from a different type which overloads the `BaseCmd`'s constructor properly. See more about command types [here](Command_Types).
+2. The command will inherit from a different type which overloads the `BaseCmd`'s constructor properly. See more about command types [here](Types).
 	* Depending on the type of command, the constructor may not need to be overloaded. If this is the case, just remove the constructor line from the template. If not, modify it however in order to fit the needs of the command type.
 
  Make sure to rename the command class from `TemplateCmd` to whatever it will be and then add the code for the command in place of the comment indicating where to put it.
