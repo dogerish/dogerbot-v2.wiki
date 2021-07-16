@@ -8,7 +8,7 @@ You can invite dogerbot using this link, which uses the minimum required permiss
 Get help on making commands [here](Commands). Contributions are welcome! If you need more help, feel free to contact me on Discord (dogerish#1469).
 
 # Running the Bot
-To run the bot, you must clone the repository locally, [create a Discord bot](https://discordpy.readthedocs.io/en/stable/discord.html) if you don't already have one, set up configuration, and then run `main.js` from the local repository's folder. *As of July 16, 2021, dogerbot requires the [`314432` permissions](https://discordapi.com/permissions.html#314432)*
+To run the bot, you must clone the repository locally, [create a Discord bot](https://discordpy.readthedocs.io/en/stable/discord.html) if you don't already have one, set up configuration, install dependencies (`npm install` in the repository's folder), and then run `main.js` from the local repository's folder. *As of July 16, 2021, dogerbot requires the [`314432` permissions](https://discordapi.com/permissions.html#314432)*
 
 ## Configuring the Bot
  Copy the template (`config/t_cfg.json`) to `config/cfg.json`, and then edit `config/cfg.json` accordingly:
