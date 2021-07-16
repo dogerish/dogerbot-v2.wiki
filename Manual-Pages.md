@@ -4,9 +4,11 @@ Manual pages are plain text files that are processed each time the `man` command
 * The parser works one line at a time.
 * Blank lines are ignored.
 * Lines starting with a `#` define the start of a new field
-	* If the line starts with `#TITLE`, the rest of the line will be substituted and used as the embed title.
-	* If the line starts with `#DESCR`, the rest of the line will be substituted and used for the embed description AND for the output of `--whatis`.
-	* Otherwise, the rest of the line will be substituted and used as the field's name.
+	* If the next 5 characters of the line match a keyword, the rest of the line will be substituted and used for special things. Keywords and what they affect:
+		* TITLE: the embed title
+		* DESCR: the embed description AND the output of `--whatis`
+		* COLOR: the embed color, converted to number with `Number()`.
+	* Otherwise, the rest of the line (everything after the `#`) will be substituted and used as the field's name.
 * If the first character of the line is a tab, all tabs in the line will be replaced with `|--> ` since Discord embeds don't support tabs or repeated white space characters.
 * If this line doesn't define a new field, the contents will be substituted and added to the current field, if one exists. Line breaks are preserved.
 * Content from a `{` to the next occurrence of a `}` (no escaping or layering yet) is passed to `eval()`.
