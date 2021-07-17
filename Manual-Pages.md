@@ -16,9 +16,13 @@ Manual pages are plain text files that are processed each time the `man` command
 	* Scope
 		* Each line is its own function call, but the variable `tmp` is preserved throughout lines.
 		* Useful variables in scope:
-			* `msg`: (Discord.Message) The message that requested this manual.
-			* `cmdname`: (String) The name of the command whose manual was requested.
-			* `cmd`: (BaseCmd) The command instance of the command whose manual was requested.
+			* File scope:
+				* `utils`: The imported utilities.
+				* `cfg`: The imported configuration.
+			* Function (per line) scope:
+				* `msg`: (Discord.Message) The message that requested this manual.
+				* `cmdname`: (String) The name of the command whose manual was requested.
+				* `cmd`: (BaseCmd) The command instance of the command whose manual was requested.
 			* `tmp`: (\*) Undefined by default, optionally use for storing data between lines.
 	* Replacement: the code between matching curly braces will be replaced with the value of it executed. For example, `3 {(3 === 4) ? "is" : "isn't"} equal to 4` would become `3 isn't equal to 4`.
 
